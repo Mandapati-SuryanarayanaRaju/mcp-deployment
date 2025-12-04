@@ -79,7 +79,7 @@ To use this MCP server with Claude Desktop, add the following configuration to y
       "command": "uvx",
       "args": [
         "--from",
-        "git+https://github.com/Mandapati-SuryanarayanaRaju/mcp-deployment",
+        "git+https://github.com/Mandapati-SuryanarayanaRaju/mcp-deployment@main",
         "mcp-server"
       ]
     }
